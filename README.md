@@ -7,7 +7,7 @@
 
 - 🔭 I’m currently Studing on **BSc in CSE(Major in Software Engineering) at American International University-Bangladesh(AIUB)**
 
-- 🌱 I’m currently learning **HTML,CSS,JavaScript,ASP.Net,C#,SQL**
+- 🌱 I’m currently learning **HTML,CSS,JavaScript,SQL**
 
 - 📫 How to reach me **annankumar.bd01@gmail.com**
 
