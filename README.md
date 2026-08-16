@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **HTML,CSS,JavaScript,SQL**
 
-- 📫 How to reach me **annankumar.bd01@gmail.com**
+- 📫 How to reach me **annanksaha.bd01@gmail.com**
 
 - 📄 Know about my experiences [https://drive.google.com/drive/folders/1NgNFqzUBwAaUZ693aT_ShkNPoS7rUZ8a](https://drive.google.com/drive/folders/1NgNFqzUBwAaUZ693aT_ShkNPoS7rUZ8a)
 
