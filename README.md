@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=annanksaha01" alt="annanksaha01" /></a> </p>
 
-- 🔭 I’m currently Studing on **BSc in CSE(Major in Software Engineering) at American International University-Bangladesh(AIUB)**
+- 🔭 I done my Study on **BSc in CSE(Major in Software Engineering) at American International University-Bangladesh (AIUB)**
 
 - 🌱 I’m currently learning **HTML,CSS,JavaScript,SQL**
 
